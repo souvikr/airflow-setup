@@ -1,0 +1,12 @@
+# Airflow specific
+airflow_venv/
+*.pid
+airflow.db
+airflow-webserver.err
+airflow-webserver.out
+logs/
+__pycache__/
+*.pyc
+
+# OS specific
+.DS_Store
